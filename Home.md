@@ -12,7 +12,7 @@ My wish list consisted of the following features:
 * **Built-in storage for all settings,** not just the WiFi credentials. With WiFiManager, *"You are responsible for saving and loading these custom values. The library just collects and displays the data for you as a convenience"*, but with WiFiSettings, the convenience extends to taking care of saving and loading these values on the SPIFFS (SPI Flash FileSystem). This does have consequences: WiFiSettings litters your SPIFFS root directory with tiny files  and does not provide any alternative way of storing the settings.
 * **Less code.** Both in my sketches and in the library itself, I like a more minimalist approach to programming. WiFiSettings is approximately 10% of the size of WiFiManager's development branch.
 
-Because I don't use ESP8266 for new projects anymore, I could simply implement something for the ESP32 without having to deal with the limitations of the older chip. WiFiSettings does not support ESP8266.
+Because I don't use ESP8266 for new projects anymore, I could simply implement something for the ESP32 without having to deal with the limitations of the older chip. WiFiSettings originally did not support ESP8266, but a port was contributed and merged as version 3.0.0.
 
 But note that **WiFiManager** has several features that WifiSettings does not have, and might never get. So you can't just say that one is better than the other. They're different, and you will have to choose based on your own criteria.
 
